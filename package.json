@@ -1,0 +1,11 @@
+{
+  "name": "mein-dashboard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Persönliches Dashboard: Gesundheit, Fitness, Trading, Finanzen, Aufgaben",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
